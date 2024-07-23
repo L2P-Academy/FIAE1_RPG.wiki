@@ -13,4 +13,4 @@
 * [12. EULA](https://github.com/L2P-Academy/FIAE1_RPG/wiki/12.-EULA)
 * [13. Quellenangaben](https://github.com/L2P-Academy/FIAE1_RPG/wiki/13.-Quellenangaben)
 * 14. Special Thanks
-* 15. AI-Generated Content
+* [15. AI-Generated Content](https://github.com/L2P-Academy/FIAE1_RPG/wiki/15.-AI‐Generated-Content)
