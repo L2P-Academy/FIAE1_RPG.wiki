@@ -11,19 +11,19 @@ The following AI tools and technologies have been used in this project:
 ## Areas of Contribution
 AI has been utilized in the following areas of the project:
 
-1. Code Generation and Refactoring
+### Code Generation and Refactoring
 * Certain sections of the codebase were generated or refactored using suggestions from ChatGPT.
 * Examples include (provide specific examples or code snippets, if possible).
 
-2. Documentation
+### Documentation
 * Portions of the project documentation, including this wiki page, were created with the assistance of AI.
 * AI was used to generate initial drafts, which were then reviewed and edited by project contributors.
 
-3. Problem-Solving and Debugging
+### Problem-Solving and Debugging
 * AI tools were used to help identify and solve coding issues.
 * This includes providing potential solutions and optimizations.
 
-4. Content Creation
+### Content Creation
 * AI was used to generate text content for README files, user guides, and other documentation.
 
 ## Acknowledgment
