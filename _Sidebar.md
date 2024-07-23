@@ -1,7 +1,7 @@
 # Inhalt
-* [1. Einführung](https://github.com/L2P-Academy/FIAE1_RPG/wiki)
-* 2. Codeconvention
-* 3. Klassenstruktur
+##[1. Einführung](https://github.com/L2P-Academy/FIAE1_RPG/wiki)
+##2. Codeconvention
+##3. Klassenstruktur
 * [4. Datenbank](https://github.com/L2P-Academy/FIAE1_RPG/wiki/4.-Datenbank)
 * 5. Anforderungen
 * 6. Ressourcen
