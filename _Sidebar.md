@@ -11,6 +11,6 @@
 * 10. Testdokumentation
 * 11. Lizenz
 * [12. EULA](https://github.com/L2P-Academy/FIAE1_RPG/wiki/12.-EULA)
-* 13. Quellenangaben
+* [13. Quellenangaben](https://github.com/L2P-Academy/FIAE1_RPG/wiki/13.-Quellenangaben)
 * 14. Special Thanks
 * 15. AI-Generated Content
