@@ -1,5 +1,9 @@
-# Willkommen zum Wiki von Dungeons & Legends!
+# Willkommen zum Wiki von "Dungeons & Legends"!
 
-Dungeons & Legends ist ein RPG-Projekt, das im Rahmen eines Ausbildungskurses entstanden und zum aktuellen Zeitpunkt noch nicht vollständig lauffähig ist. 
+Dungeons & Legends ist ein RPG-Projekt, das im Rahmen eines Ausbildungskurses unter Leitung von L2P-Academy entsteht und zum aktuellen Zeitpunkt noch nicht vollständig lauffähig ist. 
 
-Im Folgenden findet ihr alle notwendigen Informationen zur Entwicklung, dem Spiel und Beteiligten.
+Im Folgenden findet ihr alle notwendigen Informationen zur Entwicklung, dem Spiel, Lizenzen und Quellen, sowie allen beteiligten EntwicklerInnen.
+
+![Startbildschirm des Spiels mit Auswahl Speichern, Spiel starten und Beenden. Das Hintergrundbild zeigt leicht verzerrt einen Ritter der auf eine epische Stadt am Horizont zugeht. Darüber prangt der Schriftzug "Dungeons & Legends"](https://i.ibb.co/HKs9v1B/Title-240724.png)
+
+_Screenshot des Startbildschirms Stand 24.07.2024_
