@@ -7,7 +7,7 @@
 * 6. Ressourcen
 * 7. Schnittstellen / Bibliotheken / Plugins
 * 8. Programmablauf
-* 9. Tutorial
+* [9. Tutorial](https://github.com/L2P-Academy/FIAE1_RPG/wiki/9.-Tutorial)
 * 10. Testdokumentation
 * [11. Lizenz](https://github.com/L2P-Academy/FIAE1_RPG/wiki/11.-Lizenz)
 * [12. EULA](https://github.com/L2P-Academy/FIAE1_RPG/wiki/12.-EULA)
