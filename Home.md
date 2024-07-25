@@ -7,3 +7,25 @@ Im Folgenden findet ihr alle notwendigen Informationen zur Entwicklung, dem Spie
 ![Startbildschirm des Spiels mit Auswahl Speichern, Spiel starten und Beenden. Das Hintergrundbild zeigt leicht verzerrt einen Ritter der auf eine epische Stadt am Horizont zugeht. Darüber prangt der Schriftzug "Dungeons & Legends!"](https://i.ibb.co/HKs9v1B/Title-240724.png)
 
 _Screenshot des Startbildschirms Stand 24.07.2024_
+
+
+***
+
+## Entwicklerteam
+
+* **L2P Academy** (Leitung)
+* antcedric91 
+* chrisbacju 
+* christian-gassmann 
+* DavidHarleydson
+* LvDenu 
+* MaximHeilmann
+* MaximilianGietz 
+* Mlieh 
+* nicollenc 
+* Pandaoria 
+* Rakinos89 
+* rclemenz 
+* ValoLuko 
+* Velsabor 
+* weirdmustard
