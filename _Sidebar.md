@@ -3,7 +3,7 @@
 * [2. Codeconvention & Vorgaben]
 * [3. Klassenstruktur]
 * [4. Fehlerquellen & Lösungen]
-* [5. Datenbank](https://github.com/L2P-Academy/FIAE1_RPG/wiki/04.-Datenbank)
+* [5. Datenbank](https://github.com/L2P-Academy/FIAE1_RPG/wiki/05.-Datenbank)
 * [6. Spielmechaniken]
 * [7. Ressourcen]
 * [8. Schnittstellen / Bibliotheken / Plugins]
