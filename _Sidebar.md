@@ -1,5 +1,5 @@
 # Inhalt
-* [1. Einführung](https://github.com/L2P-Academy/FIAE1_RPG/wiki)
+* [1. Einführung](https://github.com/L2P-Academy/FIAE1_RPG/wiki/01.-Einf%C3%BChrung)
 * [2. Codeconvention & Vorgaben]
 * [3. Klassenstruktur]
 * [4. Fehlerquellen & Lösungen]
