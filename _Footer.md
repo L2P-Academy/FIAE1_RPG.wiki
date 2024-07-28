@@ -1,1 +1,1 @@
-Wiki Stand: 25.07.2024
+Wiki Stand: 27.07.2024
