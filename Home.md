@@ -4,9 +4,8 @@ Dungeons & Legends ist ein RPG-Projekt, das im Rahmen eines Ausbildungskurses un
 
 Im Folgenden findet ihr alle notwendigen Informationen zur Entwicklung, dem Spiel, Lizenzen und Quellen, sowie allen beteiligten EntwicklerInnen.
 
-![Startbildschirm des Spiels mit Auswahl Speichern, Spiel starten und Beenden. Das Hintergrundbild zeigt leicht verzerrt einen Ritter der auf eine epische Stadt am Horizont zugeht. Darüber prangt der Schriftzug "Dungeons & Legends!"](https://i.ibb.co/HKs9v1B/Title-240724.png)
-
-_Screenshot des Startbildschirms Stand 24.07.2024_
+![Screenshot (27)](https://github.com/user-attachments/assets/8aa877d2-56b4-4bb2-814a-3786416e3ec5)
+_Screenshot des Startbildschirms Stand 02.08.2024_
 
 
 ***
@@ -29,3 +28,12 @@ _Screenshot des Startbildschirms Stand 24.07.2024_
 * ValoLuko 
 * Velsabor 
 * weirdmustard
+
+
+***
+
+**Historie:**
+
+![Startbildschirm des Spiels mit Auswahl Speichern, Spiel starten und Beenden. Das Hintergrundbild zeigt leicht verzerrt einen Ritter der auf eine epische Stadt am Horizont zugeht. Darüber prangt der Schriftzug "Dungeons & Legends!"](https://i.ibb.co/HKs9v1B/Title-240724.png)
+
+_Screenshot des Startbildschirms Stand 24.07.2024_
