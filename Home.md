@@ -7,6 +7,10 @@ Im Folgenden findet ihr alle notwendigen Informationen zur Entwicklung, dem Spie
 ![Screenshot (27)](https://github.com/user-attachments/assets/8aa877d2-56b4-4bb2-814a-3786416e3ec5)
 _Screenshot des Startbildschirms Stand 02.08.2024_
 
+![Screenshot (26)](https://github.com/user-attachments/assets/0604b416-c67c-476c-b6d9-53fe96f590ef)
+_Screenshot der Worldmap Stand 02.08.2024_
+
+
 
 ***
 
